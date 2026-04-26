@@ -1,6 +1,6 @@
-# MultiAgentOrchestration
+# Multi Agent Orchestration
 
-A .NET 10 console app that demonstrates sequential multi-agent orchestration with Microsoft Agent Framework. The app takes a user software request, runs a 5-agent pipeline, and generates a small web app output (HTML, CSS, JavaScript) plus a QA report.
+A .NET 10 console app that demonstrates sequential multi-agent orchestration with Microsoft Agent Framework and Microsoft Foundry Local. The app takes a user software request, runs a 5-agent pipeline, and generates a small web app output (HTML, CSS, JavaScript) plus a QA report.
 
 ## Latest Updates
 
