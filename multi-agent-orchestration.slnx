@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="MultiAgentOrchestration.Tests/MultiAgentOrchestration.Tests.csproj" />
+  <Project Path="MultiAgentOrchestration/MultiAgentOrchestration.csproj" />
+  <Properties Name="TeamFoundationVersionControl">
+    <Property Name="SccEnterpriseProvider" Value="{4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}" />
+    <Property Name="SccLocalPath0" Value="." />
+    <Property Name="SccLocalPath1" Value="MultiAgentOrchestration" />
+    <Property Name="SccLocalPath2" Value="MultiAgentOrchestration.Tests" />
+    <Property Name="SccNumberOfProjects" Value="3" />
+    <Property Name="SccProjectName1" Value="MultiAgentOrchestration" />
+    <Property Name="SccProjectName2" Value="MultiAgentOrchestration.Tests" />
+    <Property Name="SccProjectUniqueName1" Value="MultiAgentOrchestration\\MultiAgentOrchestration.csproj" />
+    <Property Name="SccProjectUniqueName2" Value="MultiAgentOrchestration.Tests\\MultiAgentOrchestration.Tests.csproj" />
+    <Property Name="SccTeamFoundationServer" Value="https://dev.azure.com/shirazadamops" />
+  </Properties>
+</Solution>
